@@ -28,6 +28,8 @@
 
 ![众包跑分看板](https://raw.githubusercontent.com/china-magic-ai/llm-hardware-bench/main/assets/leaderboard.png)
 
+![跑分市场](https://raw.githubusercontent.com/china-magic-ai/llm-hardware-bench/main/assets/market.png)
+
 ## 技术栈
 
 `Python` · `llama.cpp` · `llama-server` · `Ollama` · `GitHub Actions` · `GitHub Pages` · `静态数据看板`
