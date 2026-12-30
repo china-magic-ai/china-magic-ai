@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm dejun.yu
 
-<!--
-**china-magic-ai/china-magic-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 本地大模型硬件评测 & 开源工具作者 —— 专注端侧推理、性价比与可复现跑分。
 
-Here are some ideas to get you started:
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/china-magic-ai/llm-hardware-bench/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/china-magic-ai/llm-hardware-bench?style=social)](https://github.com/china-magic-ai/llm-hardware-bench)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 我在做什么
+
+把「自己这台机器到底能跑多大模型、跑多快、划不划算」这件事做成可复现、可对比、可众包的数据。
+
+- **硬件采集 → tok/s 测速 → 性价比与生长曲线**：换显卡、加内存、换量化前后都能纵向对比。
+- **众包跑分看板**：`实测 / 社区提交 / 推算` 三档来源标记，同显卡同模型同量化组内可比排名。
+- **工程取向**：先实测再下结论，数据带证据链，不靠推算冒充实测。
+
+## 项目
+
+| 项目 | 说明 |
+|---|---|
+| [llm-hardware-bench](https://github.com/china-magic-ai/llm-hardware-bench) | 本地大模型硬件跑分与众包看板流水线（MIT）· Python / GitHub Actions / Pages |
+| [openclaw-easy](https://github.com/china-magic-ai/openclaw-easy) | 早期实验项目 |
+
+📊 在线跑分看板：`https://china-magic-ai.github.io/llm-hardware-bench/`（Pages 开启后生效）
+
+## 技术栈
+
+`Python` · `llama.cpp` · `llama-server` · `Ollama` · `GitHub Actions` · `GitHub Pages` · `静态数据看板`
+
+## 协作
+
+欢迎提交你的硬件实测成绩：Fork 后用 [Issue 表单](https://github.com/china-magic-ai/llm-hardware-bench/issues/new/choose) 或 PR 投递 `community/submissions/*.json`，自动校验后合入看板。贡献授权见 [CONTRIBUTING.md](https://github.com/china-magic-ai/llm-hardware-bench/blob/main/CONTRIBUTING.md)。
+
+---
+
+*Built with measurements, not guesses.*
