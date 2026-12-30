@@ -1,17 +1,21 @@
 # 👋 Hi, I'm dejun.yu
 
-> 本地大模型硬件评测 & 开源工具作者 —— 专注端侧推理、性价比与可复现跑分。
+> 中国 AI 爱好者 · 跨行业工程实践者 —— 从端侧大模型硬件评测，到蓄电池 OEM 代工、软件开发与 AI 一体机落地。
 
 [![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/china-magic-ai/llm-hardware-bench/blob/main/LICENSE)
 [![Stars](https://img.shields.io/github/stars/china-magic-ai/llm-hardware-bench?style=social)](https://github.com/china-magic-ai/llm-hardware-bench)
 
 ## 我在做什么
 
-把「自己这台机器到底能跑多大模型、跑多快、划不划算」这件事做成可复现、可对比、可众包的数据。
+**开源评测 · llm-hardware-bench**
+把「自己这台机器到底能跑多大模型、跑多快、划不划算」做成可复现、可对比、可众包的数据。
 
 - **硬件采集 → tok/s 测速 → 性价比与生长曲线**：换显卡、加内存、换量化前后都能纵向对比。
 - **众包跑分看板**：`实测 / 社区提交 / 推算` 三档来源标记，同显卡同模型同量化组内可比排名。
 - **工程取向**：先实测再下结论，数据带证据链，不靠推算冒充实测。
+
+**产业实践 · AI 与实体行业结合**
+不止于跑分，也在真实业务里把技术落地：蓄电池 OEM 工厂代工、软件开发、AI 一体机方案，关注算力成本与可交付性。
 
 ## 项目
 
