@@ -26,7 +26,7 @@
 
 📊 在线跑分看板：[china-magic-ai.github.io/llm-hardware-bench](https://china-magic-ai.github.io/llm-hardware-bench/)
 
-![众包跑分看板](https://raw.githubusercontent.com/china-magic-ai/llm-hardware-bench/main/docs/screenshots/leaderboard.png)
+![众包跑分看板](https://raw.githubusercontent.com/china-magic-ai/llm-hardware-bench/main/assets/leaderboard.png)
 
 ## 技术栈
 
