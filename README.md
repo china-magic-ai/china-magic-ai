@@ -24,7 +24,7 @@
 | [llm-hardware-bench](https://github.com/china-magic-ai/llm-hardware-bench) | 本地大模型硬件跑分与众包看板流水线（MIT）· Python / GitHub Actions / Pages |
 | [openclaw-easy](https://github.com/china-magic-ai/openclaw-easy) | 早期实验项目 |
 
-📊 在线跑分看板：`https://china-magic-ai.github.io/llm-hardware-bench/`（Pages 开启后生效）
+📊 在线跑分看板：[china-magic-ai.github.io/llm-hardware-bench](https://china-magic-ai.github.io/llm-hardware-bench/)
 
 ## 技术栈
 
@@ -33,6 +33,14 @@
 ## 协作
 
 欢迎提交你的硬件实测成绩：Fork 后用 [Issue 表单](https://github.com/china-magic-ai/llm-hardware-bench/issues/new/choose) 或 PR 投递 `community/submissions/*.json`，自动校验后合入看板。贡献授权见 [CONTRIBUTING.md](https://github.com/china-magic-ai/llm-hardware-bench/blob/main/CONTRIBUTING.md)。
+
+## 联系与合作
+
+开放交流方向：开源共建与硬件实测合作 · AI 一体机与行业落地方案 · 蓄电池 OEM 工厂代工 · 软件开发 · 项目投资洽谈。
+
+- **微信 / WhatsApp**：`15588605664`
+
+> 联系时请简单说明来意与场景，方便高效沟通。
 
 ---
 
